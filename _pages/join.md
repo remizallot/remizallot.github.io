@@ -16,6 +16,9 @@ Why Join Us?
 
 Opportunities
 ======
+**Funded PhD Studentship (closing 25 February 2027)**<br />
+A funded 3.5-year PhD studentship on lanosterol catabolism in mycobacterial infection of human macrophages is open, starting in October 2027. I am particularly interested in candidates who already have hands-on laboratory experience with *Mycobacterium* species. Details and how to apply are in the [news post](/posts/2026/12/funded-phd-studentship-lanosterol-catabolism/).
+
 **Postdoctoral Positions**<br />
 If you are an experienced researcher looking to advance your career in a collaborative and innovative environment, our lab provides an excellent platform for your professional growth. We offer the chance to mentor candidates applying for externally funded positions, such as the Marie Skłodowska-Curie Actions Postdoctoral Fellowship (MSCA PF). I have personally benefited from this scheme, and I have a good understanding of what is looked for in an application. Other funding calls are available. Please do not hesitate: Reach out if you have an idea worth exploring.
 
