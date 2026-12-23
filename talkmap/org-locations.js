@@ -55,9 +55,24 @@ var addressPoints = [
     -71.5056972
   ],
   [
+    "Enzyme Function Initiative (EFI) tools workshop<br />2018 Penn State Bioinorganic Workshop, The Pennsylvania State University; State College, PA, USA (2018)",
+    40.7944504,
+    -77.8616386
+  ],
+  [
+    "Enzyme Function Initiative (EFI) tools workshop<br />Gordon Research Conference on Enzymes, Coenzymes and Metabolic Pathways; Waterville Valley, NH, USA (2018)",
+    43.9496312,
+    -71.5056972
+  ],
+  [
     "QueI and its associated activator QueJ are non-orthologous replacement of the nitrile reductase QueF in the queuosine biosynthesis pathway<br />Frontiers in Metallobiochemistry Symposium and Bioinorganic Workshop; State College, PA, USA (2018)",
     40.7944504,
     -77.8616386
+  ],
+  [
+    "Enzyme Function Initiative (EFI) tools workshop<br />University of Florida; Gainesville, FL, USA (2019)",
+    29.6519684,
+    -82.3249846
   ],
   [
     "Genomic enzymology web tools for functional assignment: Generating and analysing Sequence Similarity Networks and Genome Neighborhood Networks with the EFI suite<br />Institut Pasteur, Centre of Bioinformatics, Biostatistics and Integrative Biology; Paris, France (2019)",
