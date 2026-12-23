@@ -45,7 +45,7 @@ Amount: £33,954
 - **Inception programme (Investissement d’Avenir) - Travel Grant (Workshop Instructor)**<br />
 Role: Workshop Instructor at Institut Pasteur (Paris) - Grant ANR-16-CONV-0005<br />
 Duration: 17 to 21 June 2019<br />
-From Genes to Function: A Survival Guide to Web-Based Tools for Microbiologists<br />
+Workshop: From Genes to Function: A Survival Guide to Web-Based Tools for Microbiologists<br />
 Amount: €3,000
 
 - **Sêr Cymru II COFUND Fellowship**<br />

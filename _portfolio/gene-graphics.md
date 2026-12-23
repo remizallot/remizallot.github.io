@@ -1,6 +1,6 @@
 ---
 title: "Gene Graphics"
-excerpt: "A web application for visualizing genomic neighborhoods, published in Bioinformatics (2018)."
+excerpt: "A web application for visualising genomic neighbourhoods, published in Bioinformatics (2018)."
 collection: portfolio
 date: 2018-01-01
 ---

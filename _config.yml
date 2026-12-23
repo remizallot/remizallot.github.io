@@ -194,6 +194,9 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - markdown_generator
+  - docker-compose.yaml
+  - talkmap.py
   - tmp
   - vendor
 keep_files:
