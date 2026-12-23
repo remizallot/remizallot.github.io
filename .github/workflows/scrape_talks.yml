@@ -26,7 +26,7 @@ jobs:
 
     - name: Install dependencies
       run: |
-        pip install -r .github/workflows/requirements.txt
+        pip install --require-hashes -r .github/workflows/requirements.txt
 
     - name: Run Jupyter Notebook
       run: |
