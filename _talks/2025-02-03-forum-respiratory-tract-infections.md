@@ -8,4 +8,3 @@ date: 2025-02-03
 dates: "3–5 February 2025"
 location: "Glasgow, United Kingdom"
 ---
-February 3-5, 2025

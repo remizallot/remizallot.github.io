@@ -7,4 +7,3 @@ venue: "National University of Singapore"
 date: 2023-11-05
 location: "Singapore"
 ---
-November 5-10, 2023

@@ -8,4 +8,3 @@ date: 2023-07-16
 dates: "16–21 July 2023"
 location: "Waterville Valley, NH, USA"
 ---
-July 16-21, 2023
