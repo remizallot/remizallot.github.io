@@ -4,6 +4,6 @@ collection: talks
 type: "Poster"
 permalink: /talks/2018-09-01-frontiers-metallobiochemistry-poster
 venue: "Frontiers in Metallobiochemistry Symposium and Bioinorganic Workshop"
-date: 2018-09-01
+date: 2018-06-06
 location: "State College, PA, USA"
 ---

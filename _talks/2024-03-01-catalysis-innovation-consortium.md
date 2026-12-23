@@ -4,6 +4,6 @@ collection: talks
 type: "Invited talk"
 permalink: /talks/2024-03-01-catalysis-innovation-consortium
 venue: "Catalysis Innovation Consortium, invited virtual seminar"
-date: 2024-03-01
+date: 2024-03-12
 location: "Virtual, USA"
 ---

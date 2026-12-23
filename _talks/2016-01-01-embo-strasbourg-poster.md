@@ -4,6 +4,6 @@ collection: talks
 type: "Poster"
 permalink: /talks/2016-01-01-embo-strasbourg-poster
 venue: "EMBO Conference, Ribosome Structure and Function"
-date: 2016-01-01
+date: 2016-07-06
 location: "Strasbourg, France"
 ---

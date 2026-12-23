@@ -4,6 +4,6 @@ collection: talks
 type: "Poster"
 permalink: /talks/2013-01-01-grc-plant-metabolic-poster
 venue: "Gordon Research Conference, Plant Metabolic Engineering"
-date: 2013-01-01
+date: 2013-07-07
 location: "Waterville Valley, NH, USA"
 ---

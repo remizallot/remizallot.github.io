@@ -4,6 +4,6 @@ collection: talks
 type: "Poster"
 permalink: /talks/2016-02-01-doe-jgi-poster
 venue: "DOE JGI User meeting, Genomics of Energy and Environment Meeting"
-date: 2016-02-01
+date: 2016-03-21
 location: "Walnut Creek, CA, USA"
 ---

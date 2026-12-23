@@ -4,6 +4,6 @@ collection: talks
 type: "Poster"
 permalink: /talks/2012-01-01-trna-conference-olmue
 venue: "XXIV tRNA Conference"
-date: 2012-01-01
+date: 2012-12-02
 location: "Olmué, Chile"
 ---
