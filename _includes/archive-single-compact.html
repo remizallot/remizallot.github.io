@@ -9,7 +9,7 @@
   {%- if post.type %}{{ post.type }}{% endif -%}
   {%- if post.venue %}{% if post.type %} &middot; {% endif %}{{ post.venue }}{% endif -%}
   {%- if post.location %}{% if post.type or post.venue %}, {% endif %}{{ post.location }}{% endif -%}
-  {%- if post.date %}{% if post.type or post.venue or post.location %} &middot; {% endif %}{{ post.date | date: "%B %Y" }}{% endif -%}
+  {%- if post.date and post.collection != "portfolio" and post.collection != "teaching" %}{% if post.type or post.venue or post.location %} &middot; {% endif %}{{ post.date | date: "%B %Y" }}{% endif -%}
 {%- endcapture -%}
 {%- assign entry_meta = entry_meta | strip -%}
 {%- assign entry_body = post.content | strip -%}

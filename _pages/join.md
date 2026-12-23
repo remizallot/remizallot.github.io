@@ -13,11 +13,11 @@ Opportunities
 **Funded PhD Studentship (closing 25 February 2027)**<br />
 A funded 3.5-year PhD studentship on lanosterol catabolism in mycobacterial infection of human macrophages is open, starting in October 2027. I am particularly interested in candidates who already have hands-on laboratory experience with *Mycobacterium* species. Details and how to apply are in the [news post](/posts/2026/12/funded-phd-studentship-lanosterol-catabolism/).
 
-**Postdoctoral Positions**<br />
+**Postdoctoral Fellowships**<br />
 I can mentor candidates applying for externally funded fellowships, such as the Marie Skłodowska-Curie Actions Postdoctoral Fellowship (MSCA PF). I held one of these fellowships myself, so I know what reviewers look for in an application. Other schemes exist too. If you have an idea worth exploring, get in touch.
 
 **Self-Funded Master’s by Research and PhD Programmes**<br />
-Self-funded students can join the lab for a Master’s by Research or a PhD. Our research focuses on characterising genes, enzymes, and transporters from bacterial pathogens. If you have an idea about a biological process in ESKAPE pathogens, contact me first, and we can shape the application together.
+Self-funded students can join the lab for a Master’s by Research or a PhD. If you have an idea about a biological process in ESKAPE pathogens, contact me first, and we can shape the application together.
 
 **Doctor of Clinical Science (DClinSci)**<br />
 I welcome healthcare scientists on the Higher Specialist Scientist Training (HSST) programme who would like to carry out their DClinSci research project in my lab. Projects focus on clinical microbiology: understanding how bacterial pathogens grow, persist and cause infection, and characterising the genes and enzymes involved in infection and antimicrobial resistance, supported by bioinformatics and biochemistry. Please get in touch to discuss a project idea.

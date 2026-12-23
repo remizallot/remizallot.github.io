@@ -6,8 +6,6 @@ modified: 2026-12-23
 
 {% include base_path %}
 
-## Privacy Policy
-
 This site does not run comments and does not carry advertising. No cookies are set by this site.
 
 ### Visit counting
@@ -16,7 +14,7 @@ Visits are counted with [GoatCounter](https://www.goatcounter.com), a privacy-fr
 
 ### Third-party resources
 
-To display fonts, icons, equations and the map of talk locations, pages load files from third-party servers: Google Fonts, jsDelivr, cdnjs and Esri (map tiles). As with any web request, these servers receive your IP address. They set no cookies on this site.
+To display fonts, icons, equations and the map, pages load files from third-party servers: Google Fonts, jsDelivr, cdnjs and Esri (map tiles). As with any web request, these servers receive your IP address. They set no cookies on this site.
 
 ### Theme preference
 
