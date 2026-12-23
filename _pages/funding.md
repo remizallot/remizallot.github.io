@@ -3,7 +3,7 @@ title: "Funding"
 permalink: /funding/
 ---
 
-Over the years, I have benefited from funding from various sources, and I am deeply grateful to the funders who have supported my research. Their support has been instrumental in advancing my work and contributing to our understanding of microbial systems.
+My research has been supported by the funders below. I am grateful to all of them.
 
 Funding Sources
 =====

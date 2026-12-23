@@ -2,7 +2,7 @@
 title: "Collaborators"
 permalink: /collaborators/
 ---
-We achieve more together than any of us could alone. The Zallot Lab is proud to collaborate with a diverse range of researchers and institutions, both nationally and internationally. Our collaborations span various disciplines, including bioinformatics, biochemistry, genetics and microbiology, all with the shared goal of advancing our understanding of microbial systems to enhance human health.
+Most of what we publish is joint work. These are the people we work with most closely.
 
 Collaborators
 =====
@@ -16,4 +16,4 @@ Collaborators
 
 How to Collaborate
 =====
-We are always open to new collaborations that align with our research interests. If you are interested in collaborating with the Zallot Lab, please reach out to us with your ideas and proposals. We look forward to exploring potential partnerships that can advance our shared goals.
+If you think we could help with a question of yours, or you with one of ours, write to me (email link in the sidebar of the [home page](/)).
