@@ -7,6 +7,7 @@ on:
       - '_talks/**'
       - 'talkmap.ipynb'
       - '.github/workflows/scrape_talks.yml'
+      - '.github/workflows/requirements.txt'
 
 jobs:
   build:
@@ -25,8 +26,7 @@ jobs:
 
     - name: Install dependencies
       run: |
-        pip install jupyter pandas requests beautifulsoup4 geopy  # Add other dependencies as needed
-        pip install getorg --upgrade
+        pip install -r .github/workflows/requirements.txt
 
     - name: Run Jupyter Notebook
       run: |
