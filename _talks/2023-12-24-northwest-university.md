@@ -1,5 +1,5 @@
 ---
-title: "Invited talk"
+title: "Genomic enzymology web tools for functional assignment: generating and analysing Sequence Similarity Networks (SSNs) and Genome Neighbourhood Networks (GNNs) with the EFI suite"
 collection: talks
 type: "Invited talk"
 permalink: /talks/2023-12-24-northwest-university
