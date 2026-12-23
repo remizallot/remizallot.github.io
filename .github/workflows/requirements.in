@@ -1,5 +1,3 @@
-nbconvert
-ipykernel
 python-frontmatter
-getorg
 geopy
+pyyaml

@@ -1,19 +1,34 @@
-# Career and training stages that don't otherwise appear on the talk map
-# (i.e. aren't already covered by an entry in _talks/). Picked up by
-# talkmap.py / talkmap.ipynb alongside the talks and pinned in yellow,
-# same as any other institution worked at.
-- title: "Initial training: Licence, Master's & PhD"
-  venue: "Université de Bordeaux Segalen"
+# Places of training and work, shown on the map (/talkmap.html) as their own
+# kind of pin, separate from the talks in _talks/. Read by talkmap.py.
+# `location` is what gets geocoded: keep it specific to the institution so the
+# pin does not sit on top of the pins of talks given in the same city.
+- title: "Initial training: Licence, Master's and PhD"
+  venue: "Université de Bordeaux"
   location: "146 Rue Léo Saignat, 33000 Bordeaux, France"
   start_year: 2003
   end_year: 2011
 - title: "Postdoctoral Researcher"
   venue: "Microbiology and Cell Science Department, University of Florida"
-  location: "Gainesville, FL, USA"
+  location: "University of Florida, Gainesville, FL, USA"
   start_year: 2011
   end_year: 2016
+- title: "Enzyme Function Initiative team"
+  venue: "Carl R. Woese Institute for Genomic Biology, University of Illinois at Urbana-Champaign"
+  location: "1206 West Gregory Drive, Urbana, IL, USA"
+  start_year: 2016
+  end_year: 2019
 - title: "Marie Skłodowska-Curie Individual Fellow"
   venue: "Institute of Life Science, Swansea University Medical School"
-  location: "Swansea, United Kingdom"
+  location: "Swansea University, Swansea, United Kingdom"
   start_year: 2019
   end_year: 2022
+- title: "Research Associate"
+  venue: "Manchester Institute of Biotechnology, The University of Manchester"
+  location: "Manchester Institute of Biotechnology, Manchester, United Kingdom"
+  start_year: 2022
+  end_year: 2023
+- title: "Lecturer, then Senior Lecturer (Associate Professor) in Biochemistry"
+  venue: "Manchester Metropolitan University"
+  location: "Manchester Metropolitan University, Manchester, United Kingdom"
+  start_year: 2023
+  end_year: "present"
