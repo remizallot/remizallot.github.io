@@ -7,6 +7,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
+**I use comparative genomics and genomic enzymology, backed by experiments at the bench, to assign functions to unknown genes and enzymes; currently, my focus is sterol metabolism in mycobacteria.**
+
 Dalton Building<br>
 Chester Street<br>
 M1 5GD<br>
