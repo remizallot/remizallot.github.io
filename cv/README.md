@@ -33,6 +33,25 @@ This produces `cv.pdf`.
   readable and importable into any reference manager, independent of the CV.
 - `.gitignore` -- ignores LaTeX build byproducts (`.aux`, `.bbl`, `.log`, etc).
 
+## Keeping the talks list in sync
+
+The "Conferences and Talks" section is not written by hand. `cv.tex` reads
+`talks.tex`, which `make_talks.py` writes from `_talks/*.md`. From the repo root:
+
+```sh
+python3 cv/make_talks.py
+```
+
+Then compile as above and copy `cv/cv.pdf` to `files/pdf/CV-Zallot-Remi.pdf`.
+
+Dates: the website shows month and year only, taken from `date`. The CV shows
+the optional `dates` field when a talk has one, and month and year otherwise:
+
+```yaml
+date: 2026-03-23
+dates: "23–26 March 2026"
+```
+
 ## Keeping publications.bib in sync
 
 If new publications are added to `_publications/`, regenerate the bib

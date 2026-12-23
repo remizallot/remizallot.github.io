@@ -5,5 +5,6 @@ type: "Oral presentation"
 permalink: /talks/2023-07-12-mmu-life-sciences-seminar
 venue: "Departmental seminar, Department of Life Sciences, Manchester Metropolitan University"
 date: 2023-07-12
+dates: "12 July 2023"
 location: "Dalton Building, Chester Street, Manchester, United Kingdom"
 ---
