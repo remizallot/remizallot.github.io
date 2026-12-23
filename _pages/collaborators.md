@@ -1,8 +1,8 @@
 ---
-title: "Collaboration"
+title: "Collaborators"
 permalink: /collaborators/
 ---
-The sum of us is greater than any single individual. The Zallot Lab is proud to collaborate with a diverse range of researchers and institutions, both nationally and internationally. Our collaborations span various disciplines, including bioinformatics, biochemistry, genetics and microbiology, all with the shared goal of advancing our understanding of microbial systems to enhance human health.
+We achieve more together than any of us could alone. The Zallot Lab is proud to collaborate with a diverse range of researchers and institutions, both nationally and internationally. Our collaborations span various disciplines, including bioinformatics, biochemistry, genetics and microbiology, all with the shared goal of advancing our understanding of microbial systems to enhance human health.
 
 Collaborators
 =====

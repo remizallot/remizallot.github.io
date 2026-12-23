@@ -89,6 +89,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
+  theses:
+    title: 'PhD Thesis'
   conferences:
     title: 'Conference Papers'
 

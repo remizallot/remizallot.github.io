@@ -2,17 +2,17 @@
 title: "Join the lab!"
 permalink: /join/
 ---
-The Zallot Lab at Manchester Metropolitan University welcomes motivated and curious individuals to join our dynamic research team. We offer opportunities for self-funded Master’s by Research, PhD and Doctor of Clinical Science (DClinSci) programmes, and we welcome postdoctoral researchers aiming to secure external funding. Our research spans bioinformatics, biochemistry, microbiology, and education, with a focus on enhancing human health through a deeper understanding of microbial systems.
+The Zallot Lab at Manchester Metropolitan University welcomes motivated and curious individuals to join our research team. A funded PhD studentship is currently open (see Opportunities below). We also offer opportunities for self-funded Master’s by Research, PhD and Doctor of Clinical Science (DClinSci) programmes, and we welcome postdoctoral researchers aiming to secure external funding. Our research spans bioinformatics, biochemistry, microbiology, and education, with a focus on enhancing human health through a deeper understanding of microbial systems.
 
 Current Team
 ======
-- **Dr Lauren R. Hatfield** — Postdoctoral Research Associate (PDRA), funded via the Academy of Medical Sciences Springboard Award
+- **Dr Lauren R. Hatfield**, Postdoctoral Research Associate (PDRA), funded via the Academy of Medical Sciences Springboard Award
 
 Why Join Us?
 ======
 **Multidisciplinary Research**: Our lab integrates bioinformatics, biochemistry, genetics, and microbiology to tackle complex biological questions.<br />
 **Collaborative Environment**: We foster a supportive and collaborative atmosphere, encouraging intellectual curiosity and skill development.<br />
-**Impactful Work**: Our research has real-world applications, aiming to improve human health through a deeper understanding of microbial systems.
+**Impactful Work**: Our research has real-world applications and aims to improve human health.
 
 Opportunities
 ======
@@ -20,7 +20,7 @@ Opportunities
 A funded 3.5-year PhD studentship on lanosterol catabolism in mycobacterial infection of human macrophages is open, starting in October 2027. I am particularly interested in candidates who already have hands-on laboratory experience with *Mycobacterium* species. Details and how to apply are in the [news post](/posts/2026/12/funded-phd-studentship-lanosterol-catabolism/).
 
 **Postdoctoral Positions**<br />
-If you are an experienced researcher looking to advance your career in a collaborative and innovative environment, our lab provides an excellent platform for your professional growth. We offer the chance to mentor candidates applying for externally funded positions, such as the Marie Skłodowska-Curie Actions Postdoctoral Fellowship (MSCA PF). I have personally benefited from this scheme, and I have a good understanding of what is looked for in an application. Other funding calls are available. Please do not hesitate: Reach out if you have an idea worth exploring.
+If you are an experienced researcher looking to advance your career in a collaborative and innovative environment, our lab provides an excellent platform for your professional growth. I can mentor candidates applying for externally funded fellowships, such as the Marie Skłodowska-Curie Actions Postdoctoral Fellowship (MSCA PF). I have personally benefited from this scheme, and I have a good understanding of what is looked for in an application. Other schemes exist too. If you have an idea worth exploring, get in touch.
 
 **Self-Funded Master’s by Research and PhD Programmes**<br />
 We invite self-funded students to pursue a Master’s by Research or PhD in our lab. Our research focuses on characterising genes, enzymes, and transporters from bacterial pathogens. Have an idea for exploring an important biological process in ESKAPE pathogens? Let us know, and let's work together to develop an application. If you are eager to contribute to impactful research, we encourage you to contact us and then apply. 
@@ -37,4 +37,4 @@ We offer various projects annually:<br />
 
 How to Apply
 ======
-If you are interested in joining our lab, please send your CV, a statement of interest, and any relevant academic transcripts. We look forward to hearing from you!
+If you are interested in joining our lab, please send your CV, a statement of interest, and any relevant academic transcripts by email (link in the sidebar of the [home page](/)). We look forward to hearing from you!

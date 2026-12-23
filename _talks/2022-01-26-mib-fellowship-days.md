@@ -1,5 +1,5 @@
 ---
-title: "Understanding antimicrobial resistance requires characterising unknown genes identified involved"
+title: "Understanding antimicrobial resistance requires characterising unknown genes"
 collection: talks
 type: "Invited talk"
 permalink: /talks/2022-01-26-mib-fellowship-days

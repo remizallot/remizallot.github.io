@@ -9,7 +9,7 @@ tags:
 
 Our paper ["A cloaked glutamate decarboxylase sustains the GABA shunt in *Mycobacterium tuberculosis*"](/publication/2026-08-19-A-cloaked-glutamate-decarboxylase-sustains-the-GABA-shunt-in-Mycobacterium-tuberculosis) is out in *Proceedings of the National Academy of Sciences*.
 
-*Mycobacterium tuberculosis* Rv2531c had long been annotated as a lysine/ornithine/arginine decarboxylase, a superfamily of more than 26,000 sequences. It isn't one. Combining bioinformatics, microbiology, metabolomics and enzymology, we demonstrate that it is instead an L-glutamate decarboxylase that sustains carbon flux through the γ-aminobutyric acid (GABA) shunt in *M. tuberculosis*.
+*Mycobacterium tuberculosis* Rv2531c had long been annotated as a member of the lysine/ornithine/arginine decarboxylase superfamily, which holds more than 26,000 sequences. It is not one. Combining bioinformatics, microbiology, metabolomics and enzymology, we demonstrate that it is instead an L-glutamate decarboxylase that sustains carbon flux through the γ-aminobutyric acid (GABA) shunt in *M. tuberculosis*.
 
 I contributed the creation and analysis of the sequence similarity network that placed Rv2531c in the context of its enzyme family, showing that the superfamily is composed of distinct forms with different domain organisations, and that Rv2531c belongs to a group in which no enzyme had been experimentally characterised.
 

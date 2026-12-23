@@ -1,12 +1,13 @@
 ---
 title: "EFI web tools (EFI-EST, EFI-GNT, EFI-CGFP)"
-excerpt: "Genomic enzymology web tools for the Enzyme Function Initiative, developed and maintained with Nils Oberg and John Gerlt."
+excerpt: "Genomic enzymology web tools of the Enzyme Function Initiative, which I helped build and improve with Nils Oberg and John Gerlt."
 collection: portfolio
 date: 2019-01-01
 ---
 
-While part of the [Enzyme Function Initiative](https://efi.igb.illinois.edu) team at the Carl R. Woese Institute for Genomic Biology, University of Illinois at Urbana-Champaign, I helped build and improve the EFI-EST, EFI-GNT, and EFI-CGFP genomic enzymology web tools. This work is described across three papers with Nils Oberg and John Gerlt:
+While part of the [Enzyme Function Initiative](https://efi.igb.illinois.edu) team at the Carl R. Woese Institute for Genomic Biology, University of Illinois at Urbana-Champaign, I helped build and improve the EFI-EST, EFI-GNT, and EFI-CGFP genomic enzymology web tools. This work is described across four papers with Nils Oberg and John Gerlt:
 
+- ["‘Democratized’ genomic enzymology web tools for functional assignment"](/publication/2018-01-01-Democratizedgenomic-enzymology-web-tools-for-functional-assignment), *Current Opinion in Chemical Biology*, 2018
 - ["The EFI web resource for genomic enzymology tools: leveraging protein, genome, and metagenome databases to discover novel enzymes and metabolic pathways"](/publication/2019-01-01-The-EFI-web-resource-for-genomic-enzymology-tools-leveraging-protein-genome-and-metagenome-databases-to-discover-novel-enzymes-and-metabolic-pathways), *Biochemistry*, 2019
 - ["Discovery of new enzymatic functions and metabolic pathways using genomic enzymology web tools"](/publication/2021-01-01-Discovery-of-new-enzymatic-functions-and-metabolic-pathways-using-genomic-enzymology-web-tools), *Current Opinion in Biotechnology*, 2021
 - ["EFI-EST, EFI-GNT, and EFI-CGFP: enzyme function initiative (EFI) web resource for genomic enzymology tools"](/publication/2023-01-01-EFI-EST-EFI-GNT-and-EFI-CGFP-enzyme-function-initiative-EFI-web-resource-for-genomic-enzymology-tools), *Journal of Molecular Biology*, 2023
