@@ -21,8 +21,8 @@ var addressPoints = [
   ],
   [
     "Identification of genes involved in Queuosine Salvage<br />Gordon Research Conference, RNA editing; Lucca (Barga), Italy (2015)",
-    44.0469287,
-    10.4767106
+    44.0826068,
+    10.4638738
   ],
   [
     "Identification of missing enzymes and transporters involved in the synthesis and salvage of Queuosine by comparative genomics<br />EMBO Conference, Ribosome Structure and Function; Strasbourg, France (2016)",
@@ -61,8 +61,8 @@ var addressPoints = [
   ],
   [
     "Genomic enzymology web tools for functional assignment: Generating and analysing Sequence Similarity Networks and Genome Neighborhood Networks with the EFI suite<br />Institut Pasteur, Centre of Bioinformatics, Biostatistics and Integrative Biology; Paris, France (2019)",
-    48.8588897,
-    2.320041
+    48.8534951,
+    2.3483915
   ],
   [
     "Similarity Networks and Genome Neighborhood Networks for function assignment<br />School of Chemistry, Cardiff University; Cardiff, United Kingdom (2021)",
@@ -75,7 +75,7 @@ var addressPoints = [
     -2.2357845
   ],
   [
-    "Understanding antimicrobial resistance requires characterising unknown genes identified involved<br />Manchester Institute of Biotechnology (MIB) Fellowship days, The University of Manchester; 131 Princess Street, Manchester, United Kingdom (2022)",
+    "Understanding antimicrobial resistance requires characterising unknown genes<br />Manchester Institute of Biotechnology (MIB) Fellowship days, The University of Manchester; 131 Princess Street, Manchester, United Kingdom (2022)",
     53.4730745,
     -2.2357845
   ],
@@ -85,7 +85,17 @@ var addressPoints = [
     144.9631732
   ],
   [
-    "Poster presentation<br />Gordon Research Conference on Enzymes, Coenzymes and Metabolic Pathways; Waterville Valley, NH, USA (2023)",
+    "Genomic enzymology web tools for functional assignment: generating and analysing Sequence Similarity Networks (SSNs) and Genome Neighbourhood Networks (GNNs) with the EFI suite<br />Departmental seminar, Department of Life Sciences, Manchester Metropolitan University; Dalton Building, Chester Street, Manchester, United Kingdom (2023)",
+    53.4718563,
+    -2.2399882
+  ],
+  [
+    "Exploring host sterol utilization in non-tuberculous mycobacteria: unraveling a lanosterol catabolic pathway<br />Gordon Research Conference on Enzymes, Coenzymes and Metabolic Pathways; Waterville Valley, NH, USA (2023)",
+    43.9496312,
+    -71.5056972
+  ],
+  [
+    "Enzyme Function Initiative (EFI) mini workshop<br />Gordon Research Conference on Enzymes, Coenzymes and Metabolic Pathways; Waterville Valley, NH, USA (2023)",
     43.9496312,
     -71.5056972
   ],
@@ -95,27 +105,37 @@ var addressPoints = [
     103.8194992
   ],
   [
-    "Invited talk<br />Chinese Academy of Sciences, Institute of Microbiology; Beijing, China (2023)",
+    "Genomic enzymology web tools for functional assignment: generating and analysing Sequence Similarity Networks (SSNs) and Genome Neighbourhood Networks (GNNs) with the EFI suite<br />Chinese Academy of Sciences, Institute of Microbiology; Beijing, China (2023)",
     39.9057136,
     116.3912972
   ],
   [
-    "Invited talk<br />Northwest University; 229 North Taibai Road, Xi'an, China (2023)",
+    "Genomic enzymology web tools for functional assignment: generating and analysing Sequence Similarity Networks (SSNs) and Genome Neighbourhood Networks (GNNs) with the EFI suite<br />Northwest University; 229 North Taibai Road, Xi'an, China (2023)",
     34.2507732,
     108.9232143
   ],
   [
-    "Invited virtual seminar for the Catalysis Innovation Consortium<br />Catalysis Innovation Consortium; Virtual, USA (2024)",
+    "A virtual seminar to understand the full capabilities of the EFI web tools<br />Catalysis Innovation Consortium, invited virtual seminar; Virtual, USA (2024)",
     40.3101571,
     -75.1309013
   ],
   [
-    "Invited talk<br />National University of Singapore; Singapore (2024)",
+    "Enzyme Function Initiative web tools: introduction and functionalities<br />NVIDIA AI Technology Centre (NVAITC), during a visit to the National University of Singapore; Singapore (2024)",
     1.357107,
     103.8194992
   ],
   [
-    "Invited talk for MMU ECR and PhD Conference<br />Faculty of Science and Engineering, Manchester Metropolitan University; Dalton Building, Chester Street, Manchester, United Kingdom (2024)",
+    "Invited seminar<br />School of Biosciences Seminar Series, Cardiff University; Cardiff, United Kingdom (2024)",
+    51.4816546,
+    -3.1791934
+  ],
+  [
+    "My transition to the independent researcher I am now<br />ECR and PhD Conference, Faculty of Science and Engineering, Manchester Metropolitan University; Dalton Building, Chester Street, Manchester, United Kingdom (2024)",
+    53.4718563,
+    -2.2399882
+  ],
+  [
+    "Exploring host sterol utilization in non-tuberculous mycobacteria: unravelling a lanosterol catabolic pathway<br />Microbiology Day, Manchester Metropolitan University; Dalton Building, Chester Street, Manchester, United Kingdom (2024)",
     53.4718563,
     -2.2399882
   ],
@@ -125,7 +145,7 @@ var addressPoints = [
     -4.2501687
   ],
   [
-    "Leicester 2025 summer session of the Acid Fast Club meeting<br />Acid Fast Club; Leicester, United Kingdom (2025)",
+    "Enzymatic characterization of CYP123 and its role in a novel lanosterol catabolic pathway<br />Acid Fast Club, summer 2025 meeting; Leicester, United Kingdom (2025)",
     52.6362,
     -1.1331969
   ],
@@ -135,22 +155,22 @@ var addressPoints = [
     -0.1277653
   ],
   [
-    "Tuberculosis: Understanding the Disease Across Scales<br />Keystone Symposium; Cape Town, South Africa (2026)",
+    "Discovery of a lanosterol catabolic pathway in *Mycobacterium*: enzymatic, structural, and functional insights into CYP123<br />Keystone Symposia, Tuberculosis: Understanding the Disease Across Scales; Cape Town, South Africa (2026)",
     -33.9288301,
     18.4172197
   ],
   [
-    "Department Summer research symposium Seminar<br />Manchester Metropolitan University, Department of Life Sciences; Dalton Building, Chester Street, Manchester, United Kingdom (2026)",
+    "CYP123 catalyses C4-methyl oxidation of lanosterol intermediates, revealing a sterol catabolic pathway beyond cholesterol in mycobacteria<br />Summer Research Symposium, Department of Life Sciences, Manchester Metropolitan University; Dalton Building, Chester Street, Manchester, United Kingdom (2026)",
     53.4718563,
     -2.2399882
   ],
   [
-    "Invited Seminar<br />Institute of Medical Research, Northwestern Polytechnical University; Chang'an District, Xi'an, China (2026)",
+    "Overview of the EFI tools capabilities and uses<br />Institute of Medical Research, Northwestern Polytechnical University; Chang'an District, Xi'an, China (2026)",
     34.1598597,
     108.9023547
   ],
   [
-    "Invited Seminar<br />Shanghai Jiao Tong University Medical School; Shanghai, China (2026)",
+    "Overview of the EFI tools capabilities and uses<br />Shanghai Jiao Tong University Medical School; Shanghai, China (2026)",
     31.2312707,
     121.4700152
   ],
