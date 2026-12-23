@@ -1,5 +1,5 @@
 ---
-title: "Poster presentation"
+title: "Exploring host sterol utilization in non-tuberculous mycobacteria: unraveling a lanosterol catabolic pathway"
 collection: talks
 type: "Poster"
 permalink: /talks/2023-07-16-grc-enzymes-coenzymes-poster

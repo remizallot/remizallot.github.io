@@ -22,7 +22,7 @@ Duration: August 2024 to July 2026
 - **MMU Research and knowledge exchange - Research Accelerator Grant**<br />
 Project Title: Deciphering an Uncharted Sterol Catabolic Pathway and Its Relevance in Non-Tuberculous Mycobacterial Infection<br />
 Amount: £7,000<br />
-Duration: 2023–24
+Duration: January to December 2024
 
 - **Manchester-Melbourne-Toronto (MMT) Research Funds (2022)**<br />
 Project Title: Missing Links in Global Sulphur Metabolism<br />

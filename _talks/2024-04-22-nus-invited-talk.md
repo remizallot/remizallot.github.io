@@ -1,5 +1,5 @@
 ---
-title: "Invited talk"
+title: "Enzyme Function Initiative web tools: introduction and functionalities"
 collection: talks
 type: "Invited talk"
 permalink: /talks/2024-04-22-nus-invited-talk
